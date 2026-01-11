@@ -1,0 +1,9 @@
+ultralytics
+numpy
+opencv-python
+requests
+streamlit
+pymongo
+dotenv
+deep-sort-realtime
+pandas
